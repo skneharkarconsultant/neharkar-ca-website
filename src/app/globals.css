@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+html { scroll-behavior: smooth; }
+body { @apply bg-white text-slate-700 antialiased; font-family: Arial, Helvetica, sans-serif; }
+h1, h2, h3 { @apply text-navy; font-family: Georgia, "Times New Roman", serif; }
+:focus-visible { outline: 2px solid #C9A24B; outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
