@@ -32,7 +32,7 @@ export default function Home() {
         <Container className="grid gap-10 lg:grid-cols-2">
           <Reveal><Heading title="A professional firm built on trust and technical depth" /></Reveal>
           <Reveal delay={0.1}>
-            <p className="leading-relaxed">{site.name} is a tax consultancy based in Pune, Maharashtra, led by S. K. Neharkar. We assist salaried individuals, professionals, small businesses, firms and companies with tax and compliance matters.</p>
+            <p className="leading-relaxed">{site.name} is a tax consultancy based in Pune, Maharashtra, led by Pratik Neharkar. We assist salaried individuals, professionals, small businesses, firms and companies with tax and compliance matters.</p>
             <p className="mt-4 leading-relaxed">Our work spans three areas: <strong className="text-navy">taxation</strong> (income tax, GST, TDS), <strong className="text-navy">compliance support</strong> (accounting, ROC filings and audit preparation) and <strong className="text-navy">advisory</strong> (incorporation, ROC compliance and financial planning).</p>
             <Link href="/about" className="mt-5 inline-block font-medium text-navy underline decoration-gold underline-offset-4 hover:text-gold">Read about the firm</Link>
           </Reveal>
