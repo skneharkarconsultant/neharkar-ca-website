@@ -52,7 +52,7 @@ export default function About() {
           <Heading title="Leadership and team" intro="Add a short profile and your qualifications here." />
           <div className="flex max-w-xl items-center gap-5 border border-slate-200 p-6">
             <div className="flex h-20 w-20 items-center justify-center bg-navy text-gold"><User className="h-9 w-9" /></div>
-            <div><h3 className="text-xl">S. K. Neharkar</h3><p className="text-sm text-gold">Tax Consultant</p><p className="mt-1 text-sm">Add a short professional profile here.</p></div>
+            <div><h3 className="text-xl">Pratik Neharkar</h3><p className="text-sm text-gold">Tax Consultant</p><p className="mt-1 text-sm">Add a short professional profile here.</p></div>
           </div>
         </Container>
       </section>
